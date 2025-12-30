@@ -1,0 +1,22 @@
+/.venv/
+# IDE files
+.idea/
+.vscode/
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+
+# Large datasets
+Data/
+*.csv
+
+
+
